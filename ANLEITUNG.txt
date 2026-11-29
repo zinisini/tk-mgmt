@@ -1,0 +1,6 @@
+Installation über GitHub Pages (kostenlos):
+1. ZIP entpacken. Auf github.com ein kostenloses Konto anmelden.
+2. Öffentliches Repository tiefkuehlvorrat erstellen. Alle Dateien aus dem ZIP in dessen Hauptverzeichnis hochladen und Commit changes wählen. Keine persönlichen Bestandsdaten hochladen.
+3. Settings > Pages > Deploy from a branch > main > / (root) > Save.
+4. Veröffentlichte HTTPS-Adresse auf dem iPhone in Safari öffnen. Teilen > Zum Home-Bildschirm > Hinzufügen. App online einmal öffnen, danach Flugmodus testen.
+5. Daten bleiben im lokalen App-Speicher. Regelmäßig JSON-Sicherung exportieren. Alte Bestände per JSON importieren. Keine Push-Mitteilungen oder Synchronisation.
